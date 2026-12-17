@@ -1,0 +1,21 @@
+# Private local documentation (never pushed to GitHub)
+docs/
+
+# ROS 2 (colcon) build artifacts
+build/
+install/
+log/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+
+# Environment & secrets (keeps local IPs/tokens out of a public repo)
+.env
+
+# Editor & OS clutter
+.vscode/
+*.swp
+*~
+.DS_Store
